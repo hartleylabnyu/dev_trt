@@ -24,8 +24,8 @@ def main():
         raise ValueError("Invalid or duplicate age/gender counts")
     if not d.gender.isin(["Female", "Male", "Other"]).all() or not d.age_year.between(10, 25).all():
         raise ValueError("Unexpected gender or age category")
-    if (d.n <= 0).any() or not (d.n == d.n.astype(int)).all() or d.n.sum() != 161:
-        raise ValueError("Figure 1 requires 161 participants with positive integer counts")
+    if (d.n <= 0).any() or not (d.n == d.n.astype(int)).all() or d.n.sum() != 183:
+        raise ValueError("Figure 1 requires 183 participants with positive integer counts")
     grouped = d.assign(group=pd.cut(d.age_year, [9, 12, 17, 25], labels=["Children (10-12)", "Adolescents (13-17)", "Adults (18-25)"]))
     observed = grouped.groupby(["group", "gender"], observed=True).n.sum().sort_index()
     ref = pd.read_csv(ROOT / "analysis/manuscript/tables/demographics_summary.csv")

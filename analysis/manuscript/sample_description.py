@@ -5,7 +5,7 @@ Writes to analysis/manuscript/tables/:
   sample_flow.csv              raw files -> participants -> retest pool -> analysed sample, per task, plus the N of
                                the behavioral models that use a smaller sample
   table_S1_retest_interval.csv Supplementary Table S1: days between the first run file of each session (all retest completers)
-  sample_description.csv       participants by age group (ages at session 1 of the retest pool); gender, race and
+  sample_description.csv       participants by age group (ages at session 1 of the 183 analyzed participants); gender, race and
                                ethnicity are in demographics_summary.csv (analysis/data_prep/export_demographics.py)
 
 Usage:  python analysis/manuscript/sample_description.py
@@ -62,9 +62,8 @@ def main() -> None:
     s1 = s1.rename(index={"risk": "Valence asymmetry task", "pit": "Pavlovian bias task", "twostep": "Model-based/model-free task"})
     s1.to_csv(OUT / "table_S1_retest_interval.csv")
 
-    # ---------------------------------------------------------------- age groups (retest pool = participants with both sessions of the RISK task)
-    age = pd.read_csv(REPO / "data" / "behavioral" / "risk" / "s1" / "data.csv", usecols=["subject", "age"]).drop_duplicates("subject")
-    age = age.rename(columns={"subject": "participant"})
+    # ---------------------------------------------------------------- age groups (all 183 distinct participants analyzed in at least one task)
+    age = pd.read_csv(AR / "age_study_baseline.csv", usecols=["participant", "age"]).drop_duplicates("participant")
     age["age_group"] = age_group(age["age"])
     desc = age.groupby("age_group")["age"].agg(n="size", age_mean="mean", age_sd="std", age_min="min", age_max="max").round(2)
     desc.to_csv(OUT / "sample_description.csv")

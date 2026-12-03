@@ -206,14 +206,14 @@ class ValueChecker:
     def samples(self):
         tb='analysis/manuscript/tables/'
         d=self.read(tb+'sample_description.csv').set_index('age_group')
-        for group,n,m,sd in [('Children (10-12)',35,10.9,.81),('Adolescents (13-17)',49,14.8,1.37),('Adults (18-25)',77,21.4,2.27)]:
+        for group,n,m,sd in [('Children (10-12)',42,10.86,.81),('Adolescents (13-17)',58,14.76,1.34),('Adults (18-25)',83,21.36,2.29)]:
             for field,val,tol in [('n',n,0),('age_mean',m,.05),('age_sd',sd,.005)]: self.add(group+' '+field,val,d.loc[group,field],tol)
         dm=self.read(tb+'demographics_summary.csv')
-        for group,values in [('Children (10-12)',(12,22,1)),('Adolescents (13-17)',(24,22,3)),('Adults (18-25)',(55,20,2))]:
+        for group,values in [('Children (10-12)',(15,26,1)),('Adolescents (13-17)',(26,28,4)),('Adults (18-25)',(60,21,2))]:
             for cat,val in zip(('Female','Male','Other'),values):
                 r=dm[(dm.section=='gender')&(dm.group==group)&(dm.category==cat)]
                 self.require(group+' '+cat+' identity',len(r)==1); self.add(group+' '+cat,val,r.iloc[0]['n'])
-        for section,cat,val in [('race','Caucasian/White',44.7),('race','Asian',32.9),('race','Mixed Race',12.4),('race','Black/African American',9.3),('race','Pacific Islander/Native Hawaiian',.6),('hispanic','Y',9.9)]:
+        for section,cat,val in [('race','Caucasian/White',44.8),('race','Asian',33.3),('race','Mixed Race',12.0),('race','Black/African American',9.3),('race','Pacific Islander/Native Hawaiian',.5),('hispanic','Y',10.4)]:
             r=dm[(dm.section==section)&(dm.group=='all')&(dm.category==cat)]
             self.require(cat+' identity',len(r)==1); self.add(cat+' %',val,r.iloc[0]['percent'],.05)
         s=self.read(tb+'table_S1_retest_interval.csv').set_index('task')

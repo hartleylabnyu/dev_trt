@@ -45,7 +45,7 @@ This uses the processed trial data and the saved model fits in `data/`, and writ
 | PIT | 155 | 151 |
 | Two-step | 141 | 141 |
 
-The task samples include 183 unique participants, aged 10–25. Figure 1 describes the 161 participants who completed both RISK sessions. Exclusions are listed in `data/exclusions/`. Participants are identified by pseudonymous numbers. Raw browser exports and registration records (names, dates of birth, contact details) are not part of the repository. See the [data guide](data/README.md).
+The task samples include 183 unique participants, aged 10–25. Demographic summaries and Figure 1 describe these 183 participants. Exclusions are listed in `data/exclusions/`. Participants are identified by pseudonymous numbers. Raw browser exports and registration records (names, dates of birth, contact details) are not part of the repository. See the [data guide](data/README.md).
 
 ## Layout
 

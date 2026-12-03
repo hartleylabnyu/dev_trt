@@ -9,4 +9,4 @@ The repository contains processed trial data and saved model fits. Participants 
 | `exclusions/` | Excluded participants and reasons |
 | `parameter_estimates/` | Saved Stan fits (summaries, diagnostics, thinned posterior samples) and reliability tables; see its README |
 
-Analyzed samples: 159 RISK, 151 PIT and 141 two-step participants (183 distinct participants across tasks). Demographic summaries describe the 161-person RISK retest cohort and are in `analysis/manuscript/tables/`.
+Analyzed samples: 159 RISK, 151 PIT and 141 two-step participants (183 distinct participants across tasks). Demographic summaries (Figure 1 and the Methods) describe the 183 participants and are in `analysis/manuscript/tables/`.
