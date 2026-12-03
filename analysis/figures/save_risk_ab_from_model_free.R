@@ -25,7 +25,7 @@ define_age_group <- function(df) {
       age_group = cut(
         age,
         breaks = c(10, 15, 20, 26),
-        labels = c("10 <= age < 15", "15 <= age < 20", "20 <= age < 26"),
+        labels = c("10-15", "15-20", "20-25"),
         right = FALSE
       )
     )
