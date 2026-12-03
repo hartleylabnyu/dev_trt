@@ -1,0 +1,13 @@
+Effect,Contrast,Estimate,SE,df,Stat,Value,p-value
+Change in exposure slope per SD of age,probability=0.2,-0.0001,0.0042,Inf,z,-0.04,.972
+Change in exposure slope per SD of age,probability=0.5,0.0059,0.0051,Inf,z,1.16,.246
+Change in exposure slope per SD of age,probability=0.8,0.0151,0.0047,Inf,z,3.21,.001
+Exposure slope at the mean age of the group,probability=0.2; Children (mean age 10.9),-0.084,0.007,Inf,z,-12.01,<.001
+Exposure slope at the mean age of the group,probability=0.2; Adolescents (mean age 14.8),-0.084,0.005,Inf,z,-17.82,<.001
+Exposure slope at the mean age of the group,probability=0.2; Adults (mean age 21.4),-0.084,0.006,Inf,z,-14.65,<.001
+Exposure slope at the mean age of the group,probability=0.5; Children (mean age 10.9),-0.018,0.008,Inf,z,-2.12,.034
+Exposure slope at the mean age of the group,probability=0.5; Adolescents (mean age 14.8),-0.013,0.006,Inf,z,-2.29,.022
+Exposure slope at the mean age of the group,probability=0.5; Adults (mean age 21.4),-0.005,0.007,Inf,z,-0.65,.513
+Exposure slope at the mean age of the group,probability=0.8; Children (mean age 10.9),0.027,0.008,Inf,z,3.48,<.001
+Exposure slope at the mean age of the group,probability=0.8; Adolescents (mean age 14.8),0.040,0.005,Inf,z,7.49,<.001
+Exposure slope at the mean age of the group,probability=0.8; Adults (mean age 21.4),0.061,0.006,Inf,z,9.51,<.001

@@ -1,0 +1,30 @@
+Two-step stay model: age x model-based pattern, direction validation
+
+N participants: 141 | N stay trials: 54430 
+
+# A tibble: 5 x 5
+  validation                            term          estimate p_value direction
+  <chr>                                 <chr>            <dbl>   <dbl> <chr>    
+1 glmm_interaction_term                 previous_rew~ -0.0931  0.0116  strength~
+2 model_mb_contrast_slope_by_age_z      mb_contrast_~ -0.424   0.00620 strength~
+3 subject_level_mb_vs_age_linear        age            0.00749 0.0497  increase~
+4 subject_level_mb_vs_age_spearman      age_vs_mb_sp~  0.186   0.0270  increase~
+5 subject_level_mb_vs_age_group_ordinal as.numeric(a~  0.0412  0.0658  increase~
+
+Predicted model-based contrast at age_z = -1, 0, +1
+     contrast age_z  estimate        SE  df asymp.LCL  asymp.UCL   z.ratio
+1 mb_contrast    -1 -1.060814 0.2173659 Inf -1.486843 -0.6347844 -4.880313
+2 mb_contrast     0 -1.484926 0.1557007 Inf -1.790093 -1.1797578 -9.537052
+3 mb_contrast     1 -1.909037 0.2219491 Inf -2.344050 -1.4740251 -8.601240
+       p.value                           validation session
+1 1.059174e-06 model_predicted_mb_contrast_by_age_z       1
+2 1.469495e-21 model_predicted_mb_contrast_by_age_z       1
+3 7.885956e-18 model_predicted_mb_contrast_by_age_z       1
+
+Subject-level model-based contrast by age group
+# A tibble: 3 x 5
+  age_group       n mean_mb  se_mb validation                   
+  <fct>       <int>   <dbl>  <dbl> <chr>                        
+1 Children       34   0.108 0.0244 subject_level_mb_by_age_group
+2 Adolescents    42   0.166 0.0419 subject_level_mb_by_age_group
+3 Adults         66   0.194 0.0251 subject_level_mb_by_age_group

@@ -1,0 +1,21 @@
+{
+  "task": "risk",
+  "n_synthetic": 500,
+  "sessions": 1,
+  "n_trials": 120000,
+  "true_parameters_from": "rstd_m9_sh_samp10k_posterior_sample_20261002_185200.tsv.gz",
+  "stan_file": "rstd_m9.stan",
+  "chains": 4,
+  "iter_warmup": 1000,
+  "iter_sampling": 1000,
+  "adapt_delta": 0.9,
+  "seed": 20261101,
+  "max_rhat": 1.00645,
+  "n_divergent": 0,
+  "mean_pearson_r": 0.8490957719046924,
+  "min_pearson_r": 0.7757794377062943,
+  "max_pearson_r": 0.908033696608151,
+  "fit_seconds": 2719,
+  "python": "3.13.5",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O"
+}

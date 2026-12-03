@@ -1,0 +1,8 @@
+Python models vs CmdStan lp__ (difference between the Python log posterior and lp__ must be the same constant in every draw)
+risk (joint), 159 participants: spread of (Python - lp__) over 6 draws = 6.31e-04  ->  MATCH
+risk (session 1), 159 participants: spread of (Python - lp__) over 6 draws = 8.47e-04  ->  MATCH
+pit (session 1), 151 participants: spread of (Python - lp__) over 6 draws = 4.14e-04  ->  MATCH
+risk (session 2), 159 participants: spread of (Python - lp__) over 6 draws = 7.29e-04  ->  MATCH
+pit (session 2), 151 participants: spread of (Python - lp__) over 6 draws = 8.84e-04  ->  MATCH
+pit (joint), 151 participants: spread of (Python - lp__) over 6 draws = 5.95e-04  ->  MATCH
+twostep (joint), 20 participants: spread of (Python - lp__) over 6 draws = 5.60e-05  ->  MATCH

@@ -1,0 +1,3 @@
+Effect,Contrast,df,Stat,Value,p-value
+"valence contrast (lose vs win), Session 1, odds ratio",action=no-go,Inf,OR,0.359,<.001
+"valence contrast (lose vs win), Session 1, odds ratio",action=go,Inf,OR,0.244,<.001

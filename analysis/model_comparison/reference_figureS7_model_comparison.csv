@@ -1,0 +1,19 @@
+task,model,selected_for_paper,params,cv_rank,n_subjects,loso_neg_loglik_total,diff_vs_best,diff_se,recovery_r,recovery_min,recovery_mean
+RISK,m8,False,"b1, a1-a4, q0",1,159,17950.5,0.0,0.0,b1 0.96; a1 0.47; a2 0.74; a3 0.69; a4 0.63; q0 0.89,0.47,0.73
+RISK,m9,True,"b1, a_conf, a_disc, q0",2,159,18032.6,82.1,23.8,b1 0.91; a_conf 0.77; a_disc 0.82; q0 0.91,0.77,0.85
+RISK,m6,False,"b1, a1-a4",3,159,18199.4,248.9,33.9,b1 0.95; a1 0.63; a2 0.66; a3 0.76; a4 0.68,0.63,0.74
+RISK,m7,False,"b1, a_conf, a_disc",4,159,18364.7,414.2,55.9,b1 0.95; a_conf 0.48; a_disc 0.72,0.48,0.72
+RISK,m3,False,"b1, a1, a2, q0",5,159,18875.9,925.4,87.2,b1 0.95; a1 0.70; a2 0.70; q0 0.80,0.7,0.79
+RISK,m2,False,"b1, a1, a2",6,159,19269.1,1318.6,103.3,b1 0.95; a1 0.82; a2 0.61,0.61,0.79
+RISK,m1,False,"b1, a1",7,159,19963.8,2013.3,180.6,b1 0.96; a1 0.39,0.39,0.67
+PIT,M5,False,"b1, b3, b4, a1, a2",1,151,14741.7,0.0,0.0,b1 0.96; b3 0.95; b4 0.97; a1 0.53; a2 0.75,0.53,0.83
+PIT,M3,True,"b1, b3, b4, a1",2,151,14811.5,69.9,21.0,b1 0.94; b3 0.96; b4 0.96; a1 0.54,0.54,0.85
+PIT,M6,False,"b1, b2, b3, b4, a1, a2",3,151,14869.2,127.5,15.9,b1 0.95; b2 0.92; b3 0.95; b4 0.96; a1 0.22; a2 0.52,0.22,0.75
+PIT,M4,False,"b1, b2, b3, b4, a1",4,151,14879.3,137.6,16.4,b1 0.93; b2 0.95; b3 0.95; b4 0.97; a1 0.35,0.35,0.83
+PIT,M2,False,"b1, tau, a1",5,151,17234.7,2493.0,424.2,b1 0.94; tau 0.93; a1 0.61,0.61,0.83
+PIT,M1,False,"b1, a1",6,151,18394.4,3652.8,447.7,b1 0.94; a1 0.47,0.47,0.71
+Two-step,TS-freedecay,True,free forgetting rate,1,141,22857.3,0.0,0.0,alpha1 0.94; decay 0.84; beta1m 0.78; beta1t 0.77; beta2 0.79; betac 0.90,0.77,0.84
+Two-step,TS-fixlam,False,forgetting = alpha1,2,141,23167.8,310.5,52.8,alpha1 0.93; beta1m 0.74; beta1t 0.85; beta2 0.90; betac 0.83,0.74,0.85
+Two-step,TS-freelam,False,TS-fixlam + free lambda,3,141,23186.4,329.1,55.2,alpha1 0.95; lambda 0.42; beta1m 0.72; beta1t 0.77; beta2 0.87; betac 0.85,0.42,0.76
+Two-step,TS-splitrate,False,"TS-fixlam, 2 alphas",4,141,23203.1,345.9,52.8,alpha1 0.84; alpha2 0.91; beta1m 0.74; beta1t 0.81; beta2 0.74; betac 0.85,0.74,0.82
+Two-step,TS-MF,False,no model-based term,5,141,23345.8,488.6,80.8,alpha1 0.93; beta1t 0.84; beta2 0.87; betac 0.90,0.84,0.88

@@ -1,0 +1,4 @@
+Effect,Contrast,df,Stat,Value,p-value
+session_1 - session_2,probability=0.2,785,t,2.696,.007
+session_1 - session_2,probability=0.5,785,t,0.134,.894
+session_1 - session_2,probability=0.8,785,t,-1.385,.166

@@ -1,0 +1,4 @@
+Effect,Contrast,df,Estimate,SE,z,p-value
+exposure slope,action=no-go,Inf,-0.506,0.019,-27.14,<.001
+exposure slope,action=go,Inf,0.279,0.020,13.69,<.001
+exposure slope contrast,(no-go) - go,Inf,-0.784,0.020,-39.17,<.001

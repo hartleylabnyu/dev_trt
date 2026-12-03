@@ -1,0 +1,4 @@
+task,N,mean,sd,min,max,N_below_14_days
+Pavlovian bias task,157,18.41,4.01,1,38,2
+Valence asymmetry task,161,18.41,3.59,14,40,0
+Model-based/model-free task,141,17.62,2.63,12,28,3

@@ -1,0 +1,4 @@
+age_group,n,age_mean,age_sd,age_min,age_max
+Adolescents (13-17),49,14.78,1.37,13,17
+Adults (18-25),77,21.36,2.27,18,25
+Children (10-12),35,10.86,0.81,10,12

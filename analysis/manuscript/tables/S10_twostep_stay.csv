@@ -1,0 +1,16 @@
+Effect,df,Stat,Value,p-value
+previous_reward,1,Chisq,106.67,<.001
+previous_transition,1,Chisq,14.11,<.001
+age_z,1,Chisq,0.05,.825
+session,1,Chisq,52.14,<.001
+previous_reward:previous_transition,1,Chisq,81.27,<.001
+previous_reward:age_z,1,Chisq,8.11,.004
+previous_transition:age_z,1,Chisq,12.02,<.001
+previous_reward:session,1,Chisq,1.99,.158
+previous_transition:session,1,Chisq,0.75,.387
+age_z:session,1,Chisq,11.92,<.001
+previous_reward:previous_transition:age_z,1,Chisq,6.20,.013
+previous_reward:previous_transition:session,1,Chisq,0.97,.325
+previous_reward:age_z:session,1,Chisq,2.83,.092
+previous_transition:age_z:session,1,Chisq,0.37,.546
+previous_reward:previous_transition:age_z:session,1,Chisq,1.07,.301

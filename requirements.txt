@@ -1,0 +1,8 @@
+# Analysis dependencies for Python 3.13. CmdStan 2.39.0 is required for Stan refits.
+numpy==2.3.3
+pandas==2.3.2
+scipy==1.16.2
+matplotlib==3.10.6
+seaborn==0.13.2
+statsmodels==0.14.5
+cmdstanpy==1.2.5

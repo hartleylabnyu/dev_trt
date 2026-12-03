@@ -1,0 +1,7 @@
+task,participant,reason
+risk,928,"not included in the analyzed sample"
+risk,1231,"left out of the analyses; the session-1 run holds 36 of 240 trials"
+pit,758,"Session-1 Go-to-Win accuracy below .55"
+pit,1338,"Session-1 Go-to-Win accuracy below .55"
+pit,3055,"Session-1 Go-to-Win accuracy below .55"
+pit,3251,"Session-1 Go-to-Win accuracy below .55"

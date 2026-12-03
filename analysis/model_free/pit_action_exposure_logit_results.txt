@@ -1,0 +1,208 @@
+=============================================================
+ PIT trial-level logistic model (action as outcome)
+ Outcome: go_response (1=Go, 0=No-Go)
+ Fixed: valence * action * z_exposure * z_age * session
+ Random: (1 + z_exposure | participantId) + (1 | stim_id)
+=============================================================
+
+Rows: 72480
+Participants: 151
+Stim IDs: 48
+
+Fitting full model...
+
+Model fit summary:
+Generalized linear mixed model fit by maximum likelihood (Laplace
+  Approximation) [glmerMod]
+ Family: binomial  ( logit )
+Formula: go_response ~ valence * action * z_exposure * z_age * session +  
+    (1 + z_exposure | participantId) + (1 | stim_id)
+   Data: d
+Control: ctrl
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+  76412.3   76743.2  -38170.2   76340.3     72444 
+
+Scaled residuals: 
+     Min       1Q   Median       3Q      Max 
+-14.5082  -0.6617   0.3014   0.6371   7.2013 
+
+Random effects:
+ Groups        Name        Variance Std.Dev. Corr
+ participantId (Intercept) 0.28583  0.5346       
+               z_exposure  0.02785  0.1669   0.27
+ stim_id       (Intercept) 0.01387  0.1178       
+Number of obs: 72480, groups:  participantId, 151; stim_id, 48
+
+Fixed effects:
+                                            Estimate Std. Error z value
+(Intercept)                                 0.401206   0.047818   8.390
+valence1                                   -0.527740   0.019846 -26.592
+action1                                    -1.110423   0.019975 -55.592
+z_exposure                                 -0.113359   0.016752  -6.767
+z_age                                       0.007567   0.044540   0.170
+session1                                    0.069436   0.009526   7.289
+valence1:action1                            0.059634   0.019820   3.009
+valence1:z_exposure                        -0.032417   0.009807  -3.305
+action1:z_exposure                         -0.392145   0.010010 -39.175
+valence1:z_age                              0.044984   0.009536   4.717
+action1:z_age                              -0.171115   0.009724 -17.597
+z_exposure:z_age                           -0.032986   0.016689  -1.977
+valence1:session1                          -0.080314   0.009523  -8.434
+action1:session1                           -0.007135   0.009523  -0.749
+z_exposure:session1                         0.029133   0.009674   3.011
+z_age:session1                              0.009990   0.009493   1.052
+valence1:action1:z_exposure                 0.010032   0.009773   1.027
+valence1:action1:z_age                      0.009129   0.009511   0.960
+valence1:z_exposure:z_age                  -0.002845   0.009684  -0.294
+action1:z_exposure:z_age                   -0.075630   0.009836  -7.689
+valence1:action1:session1                   0.036746   0.009523   3.859
+valence1:z_exposure:session1               -0.006693   0.009674  -0.692
+action1:z_exposure:session1                -0.011603   0.009674  -1.199
+valence1:z_age:session1                     0.007116   0.009493   0.750
+action1:z_age:session1                      0.004058   0.009492   0.427
+z_exposure:z_age:session1                   0.002183   0.009653   0.226
+valence1:action1:z_exposure:z_age           0.013806   0.009667   1.428
+valence1:action1:z_exposure:session1        0.013898   0.009674   1.437
+valence1:action1:z_age:session1            -0.017895   0.009492  -1.885
+valence1:z_exposure:z_age:session1         -0.013200   0.009653  -1.367
+action1:z_exposure:z_age:session1           0.010484   0.009653   1.086
+valence1:action1:z_exposure:z_age:session1 -0.009343   0.009653  -0.968
+                                           Pr(>|z|)    
+(Intercept)                                 < 2e-16 ***
+valence1                                    < 2e-16 ***
+action1                                     < 2e-16 ***
+z_exposure                                 1.31e-11 ***
+z_age                                      0.865097    
+session1                                   3.11e-13 ***
+valence1:action1                           0.002622 ** 
+valence1:z_exposure                        0.000948 ***
+action1:z_exposure                          < 2e-16 ***
+valence1:z_age                             2.39e-06 ***
+action1:z_age                               < 2e-16 ***
+z_exposure:z_age                           0.048094 *  
+valence1:session1                           < 2e-16 ***
+action1:session1                           0.453688    
+z_exposure:session1                        0.002600 ** 
+z_age:session1                             0.292602    
+valence1:action1:z_exposure                0.304638    
+valence1:action1:z_age                     0.337169    
+valence1:z_exposure:z_age                  0.768933    
+action1:z_exposure:z_age                   1.48e-14 ***
+valence1:action1:session1                  0.000114 ***
+valence1:z_exposure:session1               0.489060    
+action1:z_exposure:session1                0.230395    
+valence1:z_age:session1                    0.453486    
+action1:z_age:session1                     0.669040    
+z_exposure:z_age:session1                  0.821124    
+valence1:action1:z_exposure:z_age          0.153241    
+valence1:action1:z_exposure:session1       0.150801    
+valence1:action1:z_age:session1            0.059380 .  
+valence1:z_exposure:z_age:session1         0.171503    
+action1:z_exposure:z_age:session1          0.277431    
+valence1:action1:z_exposure:z_age:session1 0.333093    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Type III Wald chi-square tests:
+Analysis of Deviance Table (Type III Wald chisquare tests)
+
+Response: go_response
+                                            Chisq Df Pr(>Chisq)    
+(Intercept)                               70.3976  1  < 2.2e-16 ***
+valence                                  707.1204  1  < 2.2e-16 ***
+action                                  3090.4578  1  < 2.2e-16 ***
+z_exposure                                45.7927  1  1.315e-11 ***
+z_age                                      0.0289  1  0.8650971    
+session                                   53.1368  1  3.111e-13 ***
+valence:action                             9.0531  1  0.0026225 ** 
+valence:z_exposure                        10.9256  1  0.0009485 ***
+action:z_exposure                       1534.6770  1  < 2.2e-16 ***
+valence:z_age                             22.2520  1  2.391e-06 ***
+action:z_age                             309.6686  1  < 2.2e-16 ***
+z_exposure:z_age                           3.9067  1  0.0480936 *  
+valence:session                           71.1298  1  < 2.2e-16 ***
+action:session                             0.5614  1  0.4536880    
+z_exposure:session                         9.0691  1  0.0025997 ** 
+z_age:session                              1.1076  1  0.2926017    
+valence:action:z_exposure                  1.0538  1  0.3046378    
+valence:action:z_age                       0.9212  1  0.3371693    
+valence:z_exposure:z_age                   0.0863  1  0.7689333    
+action:z_exposure:z_age                   59.1182  1  1.485e-14 ***
+valence:action:session                    14.8900  1  0.0001140 ***
+valence:z_exposure:session                 0.4786  1  0.4890599    
+action:z_exposure:session                  1.4384  1  0.2303951    
+valence:z_age:session                      0.5619  1  0.4534864    
+action:z_age:session                       0.1827  1  0.6690403    
+z_exposure:z_age:session                   0.0511  1  0.8211241    
+valence:action:z_exposure:z_age            2.0397  1  0.1532414    
+valence:action:z_exposure:session          2.0641  1  0.1508007    
+valence:action:z_age:session               3.5546  1  0.0593804 .  
+valence:z_exposure:z_age:session           1.8698  1  0.1715030    
+action:z_exposure:z_age:session            1.1796  1  0.2774310    
+valence:action:z_exposure:z_age:session    0.9368  1  0.3330930    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Exposure simple slopes by valence x action x session (z_age=0):
+ valence action session   z_exposure.trend     SE  df asymp.LCL asymp.UCL
+ lose    no-go  session_1           -0.503 0.0297 Inf    -0.561    -0.445
+ win     no-go  session_1           -0.473 0.0272 Inf    -0.526    -0.419
+ lose    go     session_1            0.256 0.0280 Inf     0.202     0.311
+ win     go     session_1            0.383 0.0393 Inf     0.305     0.460
+ lose    no-go  session_2           -0.553 0.0301 Inf    -0.612    -0.494
+ win     no-go  session_2           -0.493 0.0272 Inf    -0.547    -0.440
+ lose    go     session_2            0.216 0.0279 Inf     0.161     0.271
+ win     go     session_2            0.260 0.0346 Inf     0.192     0.328
+
+Confidence level used: 0.95 
+
+Post hoc: valence odds ratio (lose vs win) within action, Session 1 (S7):
+action = no-go:
+ contrast odds.ratio     SE  df asymp.LCL asymp.UCL null z.ratio p.value
+ lose/win      0.359 0.0215 Inf     0.320     0.404    1 -17.105  <.0001
+
+action = go:
+ contrast odds.ratio     SE  df asymp.LCL asymp.UCL null z.ratio p.value
+ lose/win      0.244 0.0160 Inf     0.215     0.278    1 -21.480  <.0001
+
+Confidence level used: 0.95 
+Intervals are back-transformed from the log odds ratio scale 
+Tests are performed on the log odds ratio scale 
+
+Post hoc: no-go vs go odds ratio at low / median / high age (10th / 50th / 90th percentile of age), Session 1:
+z_age = -1.31846006251993:
+ contrast odds.ratio      SE  df asymp.LCL asymp.UCL null z.ratio p.value
+ no-go/go     0.1662 0.00933 Inf    0.1489    0.1855    1 -31.979  <.0001
+
+z_age = -0.0312565963097395:
+ contrast odds.ratio      SE  df asymp.LCL asymp.UCL null z.ratio p.value
+ no-go/go     0.1081 0.00482 Inf    0.0991    0.1180    1 -49.898  <.0001
+
+z_age = 1.25594686990045:
+ contrast odds.ratio      SE  df asymp.LCL asymp.UCL null z.ratio p.value
+ no-go/go     0.0703 0.00409 Inf    0.0627    0.0788    1 -45.613  <.0001
+
+Results are averaged over the levels of: valence 
+Confidence level used: 0.95 
+Intervals are back-transformed from the log odds ratio scale 
+Tests are performed on the log odds ratio scale 
+
+Post hoc: exposure slopes by action at mean age (S8):
+ action z_exposure.trend     SE  df asymp.LCL asymp.UCL z.ratio p.value
+ no-go            -0.506 0.0186 Inf    -0.542    -0.469 -27.145  <.0001
+ go                0.279 0.0204 Inf     0.239     0.319  13.688  <.0001
+
+Results are averaged over the levels of: valence, session 
+Confidence level used: 0.95 
+ contrast     estimate   SE  df asymp.LCL asymp.UCL z.ratio p.value
+ (no-go) - go   -0.784 0.02 Inf    -0.824    -0.745 -39.175  <.0001
+
+Results are averaged over the levels of: valence, session 
+Confidence level used: 0.95 
+
+Saved (relative to the repository root):
+ - analysis/model_free/pit_action_exposure_logit_results.txt
+ - analysis/model_free/pit_action_exposure_logit_type3.csv
+ - analysis/model_free/pit_action_exposure_logit_exposure_slopes.csv
+ - analysis/model_free/pit_action_exposure_logit_posthoc.csv

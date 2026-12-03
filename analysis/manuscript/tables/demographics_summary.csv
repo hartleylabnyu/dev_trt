@@ -1,0 +1,20 @@
+section,group,category,n,percent
+age group,Children (10-12),participants,35,21.7
+gender,Children (10-12),Male,22,62.9
+gender,Children (10-12),Female,12,34.3
+gender,Children (10-12),Other,1,2.9
+age group,Adolescents (13-17),participants,49,30.4
+gender,Adolescents (13-17),Female,24,49.0
+gender,Adolescents (13-17),Male,22,44.9
+gender,Adolescents (13-17),Other,3,6.1
+age group,Adults (18-25),participants,77,47.8
+gender,Adults (18-25),Female,55,71.4
+gender,Adults (18-25),Male,20,26.0
+gender,Adults (18-25),Other,2,2.6
+race,all,Caucasian/White,72,44.7
+race,all,Asian,53,32.9
+race,all,Mixed Race,20,12.4
+race,all,Black/African American,15,9.3
+race,all,Pacific Islander/Native Hawaiian,1,0.6
+hispanic,all,N,145,90.1
+hispanic,all,Y,16,9.9

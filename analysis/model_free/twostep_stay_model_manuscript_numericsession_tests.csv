@@ -1,0 +1,16 @@
+"Effect","df","LRT","p_LRT","LRT_default_start_only","Wald","p_Wald"
+"previous_reward",1,NA,NA,NA,44.9454601069142,2.02599375095696e-11
+"previous_transition",1,NA,NA,NA,6.39889439964512,0.0114191454874177
+"age_z",1,NA,NA,NA,6.13600856097364,0.013245597223635
+"session",1,NA,NA,NA,41.2368423777767,1.34856569411956e-10
+"previous_reward:previous_transition",1,NA,NA,NA,46.581375731325,8.78916367992907e-12
+"previous_reward:age_z",1,NA,NA,NA,13.6940235996714,0.000215138033905152
+"previous_transition:age_z",1,NA,NA,NA,0.821944578003735,0.364612229760519
+"previous_reward:session",1,NA,NA,NA,2.47445370888978,0.115709639832925
+"previous_transition:session",1,NA,NA,NA,0.883522781085228,0.34723863009221
+"age_z:session",1,NA,NA,NA,14.980158808765,0.000108647556516233
+"previous_reward:previous_transition:age_z",1,NA,NA,NA,6.86137650084023,0.00880786719559161
+"previous_reward:previous_transition:session",1,NA,NA,NA,0.537931389367028,0.463291292348647
+"previous_reward:age_z:session",1,NA,NA,NA,4.68450266780071,0.0304358727285049
+"previous_transition:age_z:session",1,NA,NA,NA,0.197824056649538,0.656482967275105
+"previous_reward:previous_transition:age_z:session",1,NA,NA,NA,1.53727237991227,0.215024262987244

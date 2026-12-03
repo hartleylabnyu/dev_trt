@@ -1,0 +1,19 @@
+{
+  "task": "pit",
+  "age_model": false,
+  "tag": "samp10k",
+  "n_per_parameter": 151,
+  "chains": 4,
+  "iter_warmup": 2000,
+  "iter_sampling": 5000,
+  "adapt_delta": 0.99,
+  "max_treedepth": 15,
+  "priors": {
+    "prec_mu_theta": 0.001,
+    "prec_mu_beta": 0.001,
+    "b_sigma_theta": 100.0,
+    "b_sigma_beta": 100.0
+  },
+  "stan_file": "session_correlation_attenuation_nc.stan",
+  "all_diagnostics_passed": true
+}

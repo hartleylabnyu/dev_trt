@@ -1,0 +1,23 @@
+{
+  "task": "pit",
+  "n_synthetic": 250,
+  "sessions": 2,
+  "n_trials": 120000,
+  "true_parameters_from": "pgng_m3_sh_samp10k_posterior_sample_20261202_101752.tsv.gz",
+  "stan_file": "pgng_m3_sh.stan",
+  "chains": 4,
+  "chains_read_from_files": false,
+  "iter_warmup": 500,
+  "iter_sampling": 500,
+  "adapt_delta": 0.9,
+  "seed": 20261102,
+  "max_rhat": 1.03708,
+  "max_rhat_participant_parameters": 1.01982,
+  "n_divergent": 0,
+  "mean_pearson_r": 0.9139729786621259,
+  "min_pearson_r": 0.8620950684656945,
+  "max_pearson_r": 0.9449144795308234,
+  "fit_seconds": 2356,
+  "python": "3.11.6",
+  "platform": "Linux-6.12.0-264.21.1.el10_3.x86_64-x86_64-with-glibc2.39"
+}

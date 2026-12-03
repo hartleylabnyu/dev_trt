@@ -1,0 +1,4 @@
+task,n_retest_pool,n_excluded,n_trt_participants,n_trials_clean,n_trials_design,n_participants_with_repeated_run
+risk,161,2,159,76320,76320,3
+pit,155,4,151,72480,72480,2
+twostep,141,0,141,54712,56400,0

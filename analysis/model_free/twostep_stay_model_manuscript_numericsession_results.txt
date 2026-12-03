@@ -1,0 +1,62 @@
+Two-step stay model (manuscript data rules) - 2026-10-02 21:37 
+Participants with data in both sessions: 141 | left out (>10 missed second-stage responses): 7 
+N participants: 134 
+N stay trials: 52083 
+
+log-likelihood: -23943.95  convergence messages:  
+
+
+--- stay.model (lme4::glmer; Type III Wald chi-square) ---
+
+# A tibble: 15 x 4
+   Effect                                               df Chisq     p.value
+   <chr>                                             <int> <chr>     <chr>  
+ 1 previous_reward                                       1 44.95 *** <.001  
+ 2 previous_transition                                   1 6.40 *    .011   
+ 3 age_z                                                 1 6.14 *    .013   
+ 4 session                                               1 41.24 *** <.001  
+ 5 previous_reward:previous_transition                   1 46.58 *** <.001  
+ 6 previous_reward:age_z                                 1 13.69 *** <.001  
+ 7 previous_transition:age_z                             1 0.82      .365   
+ 8 previous_reward:session                               1 2.47      .116   
+ 9 previous_transition:session                           1 0.88      .347   
+10 age_z:session                                         1 14.98 *** <.001  
+11 previous_reward:previous_transition:age_z             1 6.86 **   .009   
+12 previous_reward:previous_transition:session           1 0.54      .463   
+13 previous_reward:age_z:session                         1 4.68 *    .030   
+14 previous_transition:age_z:session                     1 0.20      .656   
+15 previous_reward:previous_transition:age_z:session     1 1.54      .215   
+
+LRT from default starting values only (what afex::mixed reports) and Wald chi-square:
+                                              Effect LRT LRT_default_start_only
+1                                    previous_reward  NA                     NA
+2                                previous_transition  NA                     NA
+3                                              age_z  NA                     NA
+4                                            session  NA                     NA
+5                previous_reward:previous_transition  NA                     NA
+6                              previous_reward:age_z  NA                     NA
+7                          previous_transition:age_z  NA                     NA
+8                            previous_reward:session  NA                     NA
+9                        previous_transition:session  NA                     NA
+10                                     age_z:session  NA                     NA
+11         previous_reward:previous_transition:age_z  NA                     NA
+12       previous_reward:previous_transition:session  NA                     NA
+13                     previous_reward:age_z:session  NA                     NA
+14                 previous_transition:age_z:session  NA                     NA
+15 previous_reward:previous_transition:age_z:session  NA                     NA
+    Wald
+1  44.95
+2   6.40
+3   6.14
+4  41.24
+5  46.58
+6  13.69
+7   0.82
+8   2.47
+9   0.88
+10 14.98
+11  6.86
+12  0.54
+13  4.68
+14  0.20
+15  1.54

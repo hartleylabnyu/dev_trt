@@ -1,0 +1,16 @@
+Effect,df,Stat,Value,p-value
+z_age,"1, 157.82",F,2.12,.148
+probability,"2, 156.95",F,450.56,<.001
+session,"1, 157.03",F,1.05,.306
+exposure_z,"1, 156.98",F,18.68,<.001
+z_age:probability,"2, 159.26",F,1.40,.249
+z_age:session,"1, 157.05",F,4.04,.046
+probability:session,"2, 14151.04",F,37.07,<.001
+z_age:exposure_z,"1, 158.07",F,3.62,.059
+probability:exposure_z,"2, 156.98",F,289.24,<.001
+session:exposure_z,"1, 14145.07",F,4.22,.040
+z_age:probability:session,"2, 14152.49",F,2.30,.101
+z_age:probability:exposure_z,"2, 158.05",F,4.24,.016
+z_age:session:exposure_z,"1, 14148.13",F,3.05,.081
+probability:session:exposure_z,"2, 14142.23",F,0.45,.640
+z_age:probability:session:exposure_z,"2, 14154.51",F,1.70,.182

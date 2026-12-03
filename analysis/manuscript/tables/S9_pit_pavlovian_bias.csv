@@ -1,0 +1,4 @@
+Effect,df,Stat,Value,p-value
+z_age,"1, 149.54",F,2.88,.092
+session,"1, 149.01",F,12.13,<.001
+z_age:session,"1, 149.02",F,0.00,.995

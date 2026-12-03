@@ -1,0 +1,17 @@
+task,panel,session,n_points,n_participants,spearman_rho,rmse,observed_mean,predicted_mean
+risk,B participant x condition,1,477,159,0.9806,0.0495,,
+risk,B participant x condition,2,477,159,0.987,0.0457,,
+pit,B participant x condition,1,604,151,0.9824,0.0546,,
+pit,B participant x condition,2,604,151,0.981,0.0548,,
+twostep,A prior reward=1 common=1,1,141,141,,,0.8434,0.8566
+twostep,A prior reward=1 common=0,1,141,141,,,0.7669,0.7679
+twostep,A prior reward=0 common=1,1,141,141,,,0.6721,0.6848
+twostep,A prior reward=0 common=0,1,141,141,,,0.761,0.7301
+twostep,A prior reward=1 common=1,2,141,141,,,0.8641,0.8798
+twostep,A prior reward=1 common=0,2,141,141,,,0.7943,0.7962
+twostep,A prior reward=0 common=1,2,141,141,,,0.6936,0.7144
+twostep,A prior reward=0 common=0,2,141,141,,,0.7912,0.7556
+twostep,"B participant stays, prior common",1,141,141,0.9809,0.026,,
+twostep,"B participant stays, prior rare",1,141,141,0.9413,0.0493,,
+twostep,"B participant stays, prior common",2,141,141,0.9828,0.0285,,
+twostep,"B participant stays, prior rare",2,141,141,0.9311,0.0471,,

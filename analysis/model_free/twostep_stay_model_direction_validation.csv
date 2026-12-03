@@ -1,0 +1,12 @@
+"validation","term","estimate","std_error","statistic","p_value","odds_ratio","direction","interpretation"
+"glmm_interaction_term","previous_reward1:previous_transition1:age_z",-0.0931156716563123,0.0368748206203753,-2.52518304061555,0.0115638041968298,0.911088107130359,"strengthens_with_age","contr.sum coding: a negative reward x transition x age_z coefficient means the model-based pattern strengthens with age"
+"model_mb_contrast_slope_by_age_z","mb_contrast_trend",-0.42411180367641,0.154957950089441,-2.73694769085171,0.00620121527021613,0.654350719002948,"strengthens_with_age","emtrends model-based-contrast slope over age_z; more negative = stronger reward x transition interaction with age"
+"subject_level_mb_vs_age_linear","age",0.007486406990884,0.00378126115222245,1.97987038966717,0.0496789324522568,NA,"increases_with_age","subject-level model-based contrast per year of age"
+"subject_level_mb_vs_age_spearman","age_vs_mb_spearman",0.185654274004894,NA,NA,0.0269639383031824,NA,"increases_with_age","Spearman rho, n = 142"
+"subject_level_mb_vs_age_group_ordinal","as.numeric(age_group)",0.0411826005521672,0.0222097375848168,1.85425876352185,0.0658061924204391,NA,"increases_with_age","ordinal age-group trend (children -> adolescents -> adults)"
+"subject_level_mb_by_age_group","Children",0.10831663096662,0.0244184062462322,34,NA,NA,NA,NA
+"subject_level_mb_by_age_group","Adolescents",0.165691814496008,0.0419262122056889,42,NA,NA,NA,NA
+"subject_level_mb_by_age_group","Adults",0.193679467266737,0.0251136981520787,66,NA,NA,NA,NA
+"model_predicted_mb_contrast_by_age_z","age_z=-1",-1.06081371707354,0.217365903577893,-4.88031333163252,1.0591742548535e-06,0.346174007991201,"negative_mb_contrast","predicted MB contrast at age_z=-1"
+"model_predicted_mb_contrast_by_age_z","age_z=0",-1.48492552074995,0.155700676988289,-9.53705243594821,1.46949546305834e-21,0.226519211029175,"negative_mb_contrast","predicted MB contrast at age_z=0"
+"model_predicted_mb_contrast_by_age_z","age_z=1",-1.90903732442636,0.221949089168738,-8.60123973284253,7.88595644541455e-18,0.148223008604921,"negative_mb_contrast","predicted MB contrast at age_z=1"

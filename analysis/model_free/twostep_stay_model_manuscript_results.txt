@@ -1,0 +1,63 @@
+Two-step stay model (manuscript data rules) - 2026-10-05 14:56 
+Participants with data in both sessions: 141 | left out (screening list, only if TWOSTEP_STAY_EXCLUDE_SCREENED=1): 0 
+N participants: 141 
+N stay trials: 54430 
+
+log-likelihood: -25047.13  convergence messages: Model failed to converge with max|grad| = 0.00265267 (tol = 0.002, component 1) 
+
+matrix-form full model log-likelihood: -25047.13 
+
+--- stay.model (lme4::glmer; likelihood-ratio tests of the fixed effects) ---
+
+# A tibble: 15 x 4
+   Effect                                               df Chisq      p.value
+   <chr>                                             <int> <chr>      <chr>  
+ 1 previous_reward                                       1 106.67 *** <.001  
+ 2 previous_transition                                   1 14.11 ***  <.001  
+ 3 age_z                                                 1 0.05       .825   
+ 4 session                                               1 52.14 ***  <.001  
+ 5 previous_reward:previous_transition                   1 81.27 ***  <.001  
+ 6 previous_reward:age_z                                 1 8.11 **    .004   
+ 7 previous_transition:age_z                             1 12.02 ***  <.001  
+ 8 previous_reward:session                               1 1.99       .158   
+ 9 previous_transition:session                           1 0.75       .387   
+10 age_z:session                                         1 11.92 ***  <.001  
+11 previous_reward:previous_transition:age_z             1 6.20 *     .013   
+12 previous_reward:previous_transition:session           1 0.97       .325   
+13 previous_reward:age_z:session                         1 2.83 +     .092   
+14 previous_transition:age_z:session                     1 0.37       .546   
+15 previous_reward:previous_transition:age_z:session     1 1.07       .301   
+
+LRT from default starting values only (what afex::mixed reports) and Wald chi-square:
+                                              Effect    LRT
+1                                    previous_reward 106.67
+2                                previous_transition  14.11
+3                                              age_z   0.05
+4                                            session  52.14
+5                previous_reward:previous_transition  81.27
+6                              previous_reward:age_z   8.11
+7                          previous_transition:age_z  12.02
+8                            previous_reward:session   1.99
+9                        previous_transition:session   0.75
+10                                     age_z:session  11.92
+11         previous_reward:previous_transition:age_z   6.20
+12       previous_reward:previous_transition:session   0.97
+13                     previous_reward:age_z:session   2.83
+14                 previous_transition:age_z:session   0.37
+15 previous_reward:previous_transition:age_z:session   1.07
+   LRT_default_start_only   Wald
+1                  106.67 151.19
+2                   14.11  14.24
+3                    0.05   0.05
+4                   52.14  52.54
+5                  102.63 106.41
+6                    8.11   8.39
+7                   29.96  12.29
+8                    1.99   2.01
+9                    0.75   0.76
+10                  11.92  12.04
+11                  23.95   6.38
+12                   0.97   0.98
+13                   2.83   2.86
+14                   0.37   0.37
+15                   1.07   1.08
