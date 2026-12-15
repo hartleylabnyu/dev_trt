@@ -12,6 +12,10 @@ attenuation-corrected correlation):
     pit      models/stan/pit/pgng_m3.stan
     twostep  models/stan/twostep/two_step_free_forgetting_single_session.stan
 
+Comparison models (``--model``, with ``--session``): any other model of the model comparison (Figure S7), e.g.
+``--task risk --session 1 --model rstd_m6`` or ``--task twostep --session 1 --model two_step_free_lambda_single_session``.
+The file names are listed in models/stan/README.md.
+
 All trial data come from analysis/data_prep/trial_data.py, so every fit uses the same
 cleaned data and the same participant list (participants with clean data in both sessions).
 
@@ -115,6 +119,9 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--task", required=True, choices=list(MODELS))
     ap.add_argument("--session", type=int, choices=[1, 2], default=None, help="Omit for the joint (both-session) model.")
+    ap.add_argument("--model", default=None,
+                    help="Stem of another single-session Stan file in models/stan/<task>/ (model comparison, Figure S7); "
+                         "requires --session. Default: the model reported in the manuscript.")
     ap.add_argument("--repo-root", default=str(REPO))
     ap.add_argument("--out-dir", default=None)
     ap.add_argument("--tag", default="")
@@ -138,8 +145,16 @@ def main() -> None:
     repo = Path(args.repo_root).resolve()
     spec = MODELS[args.task]
     joint = args.session is None
-    stan_file = repo / "models" / "stan" / args.task / (spec["joint"] if joint else spec["single"])
-    stem = spec["stem_joint"] if joint else f"{spec['stem_single']}_indep_s{args.session}"
+    if args.model is not None:
+        if joint:
+            ap.error("--model needs --session 1 or --session 2 (only the model reported in the manuscript has a joint version)")
+        stan_file = repo / "models" / "stan" / args.task / f"{args.model}.stan"
+        if not stan_file.exists():
+            ap.error(f"{stan_file} does not exist")
+        stem = f"{args.model}_indep_s{args.session}"
+    else:
+        stan_file = repo / "models" / "stan" / args.task / (spec["joint"] if joint else spec["single"])
+        stem = spec["stem_joint"] if joint else f"{spec['stem_single']}_indep_s{args.session}"
     if args.max_subjects is not None:
         stem += f"_n{args.max_subjects}"
     if args.task == "twostep" and args.twostep_rule == "legacy":

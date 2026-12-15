@@ -23,6 +23,7 @@ Seven RISK models (`m1, m2, m3, m6, m7, m8, m9`), six PIT models (`M1`–`M6`) a
 | `reference_figureS7_model_comparison.csv` | The reported Figure S7 values; `check.sh` requires the rebuilt table to match it |
 | `source_provenance.csv` | Checksums of the input files |
 | `julia_sources/` | The Julia (EM) scripts that produced the inputs |
+| `verify_stan_models.py` | Checks that the Stan file of every compared model (`models/stan/`) has the same likelihood as the Julia model |
 
 ## Julia scripts
 
@@ -37,3 +38,13 @@ Seven RISK models (`m1, m2, m3, m6, m7, m8, m9`), six PIT models (`M1`–`M6`) a
 | Two-step free-forgetting model | `twostep_freedecay.jl` |
 
 Rerunning them requires Julia and the trial and fitted-parameter tables named in each script.
+
+## Stan versions of the compared models
+
+`models/stan/` holds a Stan file for each of the 18 models (see `models/stan/README.md` for the file names). The cross-validation itself used the Julia fits, not these files. To check that the Stan files are the models that were compared:
+
+```bash
+python3 analysis/model_comparison/verify_stan_models.py            # needs CmdStan; compiles 18 models, about 4 minutes
+```
+
+For random parameter values it compares CmdStan's log density with an independent Python implementation of each Julia likelihood on session-1 trials of six participants (differences between parameter sets must agree to 1e-6). If CmdStan cannot compile on your system after an operating-system update, add `--no-pch`.

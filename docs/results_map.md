@@ -26,5 +26,6 @@ Paths are relative to the repository root. Rebuilding uses the processed trials 
 | Figures S1–S3, including S2b | `analysis/model_checks/parameter_recovery.py` | Saved recovery plots or new simulations/refitting |
 | Figures S4–S6 | `analysis/model_checks/posterior_predictive_checks.py` | Conditional model replay |
 | Figure S7 | `analysis/model_comparison/build_figureS7.py` | Saved model-family scores and recovery estimates |
+| Stan files of the compared models | `analysis/model_comparison/verify_stan_models.py` | Likelihood check against the Julia models; files in `models/stan/` |
 | Figure S8 | `analysis/model_recovery/plot_figureS8.py` | Saved model-recovery scores (`analysis/model_recovery/results/`) |
 | Numerical comparison | `analysis/manuscript/verify_manuscript_values.py` | `outputs/manuscript_value_checks.*` |

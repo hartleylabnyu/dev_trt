@@ -53,7 +53,7 @@ The task samples include 183 unique participants, aged 10–25. Demographic summ
 |---|---|
 | `tasks/pavlovia/source/` | Task code (PsychoJS / jsPsych) |
 | `data/` | Processed trial data, exclusions and saved model fits |
-| `models/stan/` | Stan models |
+| `models/stan/` | Stan models: the reported models and the other models of the model comparison ([list](models/stan/README.md)) |
 | `analysis/` | Analysis code, by step above |
 | `outputs/` | Generated figures and checks |
 | `docs/` | Reproduction guide, result-to-code map, refitting instructions |
